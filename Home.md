@@ -6,6 +6,6 @@ Welcome to the pyrmsynth wiki!
 
 This wiki contains information about the use of each of these "modes" as well as installation instructions. For a list of known issues, or to report a new issue, please refer to the issue tracker.
 
- - Installation instructions
+ - [Installation instructions](https://github.com/mrbell/pyrmsynth/wiki/Installation-instructions)
  - Using `rmsynthesis.py` to process FITS imaging data.
  - Using the `rm_tools` package to write your own applications.
