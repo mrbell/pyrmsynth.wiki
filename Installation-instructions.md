@@ -3,7 +3,7 @@ Requirements for `pyrmsynth`:
 - [Numpy](http://numpy.scipy.org/)
 - [Pyfits](http://www.stsci.edu/institute/software_hardware/pyfits)
 - [Cython](http://cython.org/)
-- [pywcs]
+- [pywcs](http://stsdas.stsci.edu/astrolib/pywcs/)
 - GSL C library
 
 ## To use `rmsynthesis.py`:
